@@ -163,7 +163,7 @@ function card() {
   x.fillStyle = '#fff4dc'; x.fillRect(0, h - 440, w, 440); const t = (s, X, Y, size, col, stroke) => { x.font = `900 ${size}px Mont, sans-serif`; while (x.measureText(s).width > w - X - 60) x.font = `900 ${size -= 4}px Mont, sans-serif`; if (stroke) { x.lineJoin = 'round'; x.lineWidth = size * .2; x.strokeStyle = '#10123a'; x.strokeText(s, X, Y); } x.fillStyle = col; x.fillText(s, X, Y); };
   t('23 FLOORS UP', 60, 130, 92, '#ffd84d', 1); t(`${S.score} ${S.score === 1 ? 'floor' : 'floors'}`, 60, h - 270, 170, '#10123a'); t(S.sum, 60, h - 175, 56, '#10123a'); t(S.line, 60, h - 80, 52, '#10123a'); return c;
 }
-$('video').href = 'https://www.youtube.com/@WhatIfSnacks';
+$('video').href = 'https://www.youtube.com/shorts/YLxPlpqp0yE';
 $('play').onclick = $('replay').onclick = $('again').onclick = play; $('resume').onclick = resume; $('pause').onclick = pause;
 $('share').onclick = async () => {
   const url = location.href.split(/[?#]/)[0], text = `My raccoon climbed ${S.score} floors in 23 Floors Up. ${S.line} Beat that.`, blob = new Promise((r) => card().toBlob(r, 'image/png')), done = (w) => { $('share').textContent = w; setTimeout(() => { $('share').textContent = 'Dare a friend'; }, 1600); };
